@@ -1,0 +1,42 @@
+Reporte de Seguridad
+
+1. ¿Cuál es el punto más débil de PGP?
+   El punto más débil de PGP no está en sus algoritmos criptográficos (que son seguros), 
+   sino en la gestión de las claves. La confianza depende de que los usuarios protejan 
+   adecuadamente sus claves privadas y de la correcta verificación de la autenticidad de 
+   las claves públicas (Web of Trust). Si una clave privada es robada o una clave pública 
+   falsa es aceptada, toda la seguridad de PGP se ve comprometida.
+
+2. ¿Cuándo es conveniente utilizar solamente cifrado simétrico?
+   El cifrado simétrico es conveniente cuando:
+   - Se requiere rapidez en el proceso de cifrado y descifrado.
+   - Los datos se comparten entre un número reducido de usuarios que ya tienen un canal 
+     seguro para intercambiar la clave.
+   - Se protege información en reposo (archivos, discos duros, bases de datos), donde no 
+     se necesita intercambio de claves.
+   - Se busca simplicidad en aplicaciones locales donde la distribución de claves no es 
+     un problema.
+
+3. ¿En qué consiste el ciclo de vida del desarrollo de software seguro (etapa por etapa)?
+   El ciclo de vida del desarrollo de software seguro (SSDLC) busca integrar prácticas de 
+   seguridad en cada fase del desarrollo. Sus etapas son:
+
+   a) Planificación:
+      - Identificar requisitos de seguridad.
+      - Evaluar riesgos iniciales y definir políticas.
+   b) Diseño:
+      - Definir arquitectura segura (principio de menor privilegio, separación de funciones).
+      - Revisar diseño contra patrones inseguros conocidos.
+
+   d) Desarrollo:
+      - Seguir guías de codificación segura.
+      - Usar librerías y funciones probadas en lugar de crear soluciones inseguras.
+      - Revisiones de código y análisis estático.
+
+   e) Pruebas:
+      - Pruebas funcionales de seguridad (autenticación, autorización, cifrado).
+      - Pruebas de penetración.
+      - Validación contra amenazas identificadas.
+   f) Release:
+      - Configuración segura de servidores y entornos.
+      - Aplicación de parches y actualización constante.
